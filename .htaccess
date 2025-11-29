@@ -1,0 +1,4 @@
+# CSS, JS и изображения — кешируются 1 год
+<FilesMatch "\.(js|css|png|jpg|jpeg|svg|gif|webp|woff2|woff|ttf)$">
+  Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
